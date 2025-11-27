@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://github.com/Vestride/Shuffle/issues/558
+HostUrl=https://unpkg.com/shufflejs@6.1.0/dist/shuffle.js

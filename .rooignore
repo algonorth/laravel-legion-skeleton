@@ -1,0 +1,64 @@
+# -----------------------------
+# Laravel / PHP dependencies
+# -----------------------------
+/vendor/**
+/node_modules/**
+/bootstrap/cache/**
+/storage/**
+
+# -----------------------------
+# Build artifacts (ignore)
+# -----------------------------
+/public/build/**
+/public/hot
+/public/storage/**
+/public/**/*.map
+/public/**/*.json
+
+# -----------------------------
+# ALLOW your authored CSS/JS
+# -----------------------------
+!public/css/**
+!public/js/**
+!public/*.css
+!public/*.js
+
+# -----------------------------
+# LESS source files (include)
+# -----------------------------
+!resources/css/**/*.less
+!resources/css/*.less
+
+# -----------------------------
+# Ignore other frontend scaffolding
+# (These are not useful unless you're actively editing JS.)
+# -----------------------------
+/resources/js/**
+/resources/sass/**
+/resources/lang/**
+
+# Allow Blade views
+!resources/views/**
+
+# -----------------------------
+# Database / tests
+# -----------------------------
+/tests/**
+/database/factories/**
+/database/seeders/**
+/database/testing/**
+
+# Allow migrations (AI needs them to understand schema)
+!database/migrations/**
+
+# -----------------------------
+# Tooling / editors / configs
+# -----------------------------
+/.git/**
+/.idea/**
+/vscode/**
+/vendor-bin/**
+/phpunit.xml
+/phpunit.xml.dist
+/.env
+/.env.*.backup
